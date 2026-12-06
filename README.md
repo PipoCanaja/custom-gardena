@@ -13,6 +13,10 @@ officielle.
 | Source copiée | `home-assistant/core`, tag `2026.11.2`, `homeassistant/components/gardena_bluetooth` |
 | Bibliothèque | `gardena-bluetooth==2.10.1`, identique au cœur (ne pas changer) |
 
+Pour Home Assistant 2026.12, la branche `rebase-2026.12` reprend l'intégration du cœur
+`2026.12.0` et la bibliothèque `gardena-bluetooth==3.1.0` (comme le cœur), avec le code
+de programmation de `v0.3.3` inchangé. Elle n'est pas encore validée sur l'appareil.
+
 La branche `main` contient la version validée sur l'appareil (phases 1 à 3), publiée
 sous le tag `v0.3.3`. La phase 0 était une **copie conforme** de l'intégration du cœur :
 seule la clé `"version"` était ajoutée au `manifest.json`, obligatoire pour une
@@ -97,7 +101,7 @@ Revenir ensuite à `warning` avec la même action.
 | 1 | Diagnostic : table GATT, lectures brutes, décodage des programmations classiques | non | dans `main` |
 | 2 | Actions de debug ; traductions en/fr | oui | dans `main` |
 | 3 | Entités et actions de programmation du classique, corrections (voir ci-dessous) ; les actions de debug en écriture sont retirées | oui | dans `main`, tag `v0.3.3` |
-| 4 | Correctifs de la bibliothèque `gardena-bluetooth`, puis tests et PR vers le cœur | — | à faire |
+| 4 | Passage sur HA 2026.12.0 et bibliothèque 3.1.0 (branche `rebase-2026.12`), puis PR vers le cœur | — | en cours |
 
 Le journal des connexions (`observe`) n'est pas dans `main` : il vit dans sa propre branche,
 voir plus bas.
