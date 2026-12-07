@@ -350,7 +350,7 @@
       "message": "Programmation {slot} : jour inconnu."
     },
     "incomplete_schedule": {
-      "message": "Programmation {slot} : une programmation active doit avoir une durée supérieure à 0 s et au moins un jour."
+      "message": "Programmation {slot} : impossible de l'activer, elle a une durée de {duration} s et pour jours : {weekdays}. Une programmation active a besoin d'une durée supérieure à 0 s et d'au moins un jour. Renseignez-les avec l'action gardena_bluetooth.set_schedule (champs duration et weekdays), avec active."
     },
     "schedule_read_failed": {
       "message": "Impossible de lire la programmation {slot}."

@@ -163,7 +163,15 @@ async def async_update_schedule(
             current = Schedule.empty(slot) if clear else await _read_slot(client, slot)
             target = current.updated(**changes)
             if problem := target.validate():
-                raise error(problem, slot=slot, max=MAX_DURATION)
+                raise error(
+                    problem,
+                    slot=slot,
+                    max=MAX_DURATION,
+                    duration=target.duration,
+                    weekdays=format_weekdays(
+                        target.weekdays, coordinator.hass.config.language
+                    ),
+                )
             for offset, data in target.write_plan():
                 LOGGER.debug("Schedule %s +%s <- %s", slot, offset, data.hex(" "))
                 async with asyncio.timeout(IO_TIMEOUT):

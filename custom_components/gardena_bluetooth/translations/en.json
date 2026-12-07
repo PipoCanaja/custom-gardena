@@ -350,7 +350,7 @@
       "message": "Schedule {slot}: unknown weekday."
     },
     "incomplete_schedule": {
-      "message": "Schedule {slot}: an active schedule needs a duration above 0 s and at least one day."
+      "message": "Schedule {slot}: it cannot be enabled, it has a duration of {duration} s and days: {weekdays}. An active schedule needs a duration above 0 s and at least one day. Set them with the gardena_bluetooth.set_schedule action (duration and weekdays fields), together with active."
     },
     "schedule_read_failed": {
       "message": "Unable to read schedule {slot}."
